@@ -1,0 +1,16 @@
+Explain what a binary search tree is in two sentences.
+Write a Python function to reverse a linked list.
+What is the time complexity of quicksort in the average case?
+Summarize the difference between TCP and UDP in one paragraph.
+What does the CAP theorem state?
+Write a SQL query to find the second-highest salary in an employees table.
+Explain what a race condition is with a simple example.
+What is the difference between a process and a thread?
+Convert this logic to Python: for(int i=0;i<10;i++) System.out.println(i);
+What is normalization in database design, briefly?
+Write a function to check if a string is a palindrome.
+What is the difference between REST and GraphQL?
+Explain what a hash collision is and one way to handle it.
+What is the purpose of an index in a database?
+Write a regex to match a valid email address.
+ 
